@@ -2,6 +2,7 @@
 
 A high-contrast, lightweight performance overlay for Windows, specifically optimized for NVIDIA laptops and desktops. It provides real-time monitoring of GPU metrics with a sleek, industrial-style interface that stays on top of your games.
 
+![scr1](https://github.com/user-attachments/assets/58718de4-ea52-442e-b361-a981cc57653f)
 
 ## Features
 - **GPU Utilization:** Real-time load percentage.
